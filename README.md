@@ -3,7 +3,7 @@
 **Founder & Technical Architect @ JvX Nexus** 
 
 Global finance is running on legacy systems with high latency. I'm writing the code to bypass it. 
-Currently building **JvX Nexus**, a Technical Service Provider (TSP) routing multi-currency to e-Rupee (CBDC) via GIFT City for instant, flat-fee cross-border settlements.
+Currently building **JvX Nexus**, a Technical Service Provider (TSP) routing multi-currency to e-Rupee(CBDC)/INR via GIFT City for instant, flat-fee cross-border settlements.
 
 ### 🚀 What I'm currently working on:
 - Architecting high-performance backend infrastructure for cross-border routing.
@@ -11,9 +11,9 @@ Currently building **JvX Nexus**, a Technical Service Provider (TSP) routing mul
 - Exploring zero-friction payment processing and API integrations.
 
 ### 🛠️ Tech Stack & Architecture:
-- **Core Languages:** Python, C++, Java
+- **Core Languages:** Python
 - **Data & AI:** Streamlit, GenAI Analytics, Exploratory Data Analysis (EDA)
-- **Infrastructure:** REST APIs, Apache Kafka, H2 Database
+- **Infrastructure:** REST APIs,FAST APIs, Apache Kafka, H2 Database
 
 ### 📌 Featured Engineering Work:
 - **JvX Nexus Routing Engine:** Built a V1 logic simulation using Streamlit to demonstrate e-Rupee settlement flows.
