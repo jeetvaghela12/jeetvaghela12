@@ -1,24 +1,16 @@
-# Hi there, I'm Jeet Vaghela 👋
+# Hi, I'm Jeet 👋
 
-**Founder & Technical Architect @ JvX Nexus** 
+Solo founder building **JvX Nexus** — a compliance-first infrastructure 
+layer for Indian freelancers and exporters getting paid from abroad.
 
-Global finance is running on legacy systems with high latency. I'm writing the code to bypass it. 
-Currently building **JvX Nexus**, a Technical Service Provider (TSP) routing multi-currency to e-Rupee(CBDC)/INR via GIFT City for instant, flat-fee cross-border settlements.
+**What it does:**
+- Screens a payment for fraud and sanctions before it settles, not after
+- Checks a new client's legitimacy before you do unpaid work for them
+- Organizes foreign income documentation before tax season
 
-### 🚀 What I'm currently working on:
-- Architecting high-performance backend infrastructure for cross-border routing.
-- Simulating low-latency transaction engines and flat-fee models using Python.
-- Exploring zero-friction payment processing and API integrations.
+We never hold funds — every rupee moves through a licensed bank partner.
 
-### 🛠️ Tech Stack & Architecture:
-- **Core Languages:** Python
-- **Data & AI:** Streamlit, GenAI Analytics, Exploratory Data Analysis (EDA)
-- **Infrastructure:** REST APIs,FAST APIs, Apache Kafka, H2 Database
+🔗 [jvxnexus.com](https://jvxnexus.com)
+🔗 [LinkedIn](https://www.linkedin.com/in/jeetvaghela12)
 
-### 📌 Featured Engineering Work:
-- **JvX Nexus Routing Engine:** Built a V1 logic simulation using Streamlit to demonstrate e-Rupee settlement flows.
-- **Open Source Contribution Analyzer:** Developed a data tool using Python & Streamlit for developer analytics.
-- **Financial System Architecture:** Architected backend data streaming and API integrations (JPMorgan Chase Virtual Experience).
-
----
-*Always building. Let's connect if you're passionate about fintech infrastructure, CBDCs, or system architecture.*
+Currently building at the **GIFT IFIH Young Builders' Program Hackathon**, GIFT City.
