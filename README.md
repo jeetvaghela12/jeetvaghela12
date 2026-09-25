@@ -38,7 +38,8 @@ Alongside that, the regulatory side: FEMA, RBI purpose codes, FIRA, and the outs
 
 ### Elsewhere
 
-Selected in the top 42 — GIFT IFIH Young Builders Program startup hackathon
+Selected in the top 42 — GIFT IFIH 
+Young Builders Program startup hackathon
 Shortlisted — MeitY GENESIS EiR 3.0
 
 ---
