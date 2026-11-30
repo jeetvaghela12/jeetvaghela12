@@ -6,30 +6,41 @@ I like the parts of software that break quietly: a webhook that arrives twice, a
 
 Open to remote software engineering roles.
 
+<a href="https://www.linkedin.com/in/jeetvaghela12"><img src="https://img.shields.io/badge/LinkedIn-jeetvaghela12-0A66C2?style=for-the-badge" alt="LinkedIn: jeetvaghela12"></a>
+<a href="mailto:jeetvaghelaj@gmail.com"><img src="https://img.shields.io/badge/Email-jeetvaghelaj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jeetvaghelaj@gmail.com"></a>
+
+---
+
+### Tech I use
+
+<img src="https://skillicons.dev/icons?i=php,wordpress,mysql,py,fastapi,postgres,js,react,html,css,git,githubactions,docker,linux&perline=7" alt="PHP, WordPress, MySQL, Python, FastAPI, PostgreSQL, JavaScript, React, HTML, CSS, Git, GitHub Actions, Docker, Linux">
+
+Also: WooCommerce, WP-CLI, wp-env, PHPCS, PHPUnit, SQLAlchemy, pytest
+
 ---
 
 ### Open source
 
-- **Jetpack**: [WP Abilities: Skip a category that is already registered](https://github.com/Automattic/jetpack/pull/55577) (pull request, open)
-- **WooCommerce**: reproduced duplicate orders on WooCommerce 11.3.1 and traced the cause in [Prevent duplicate orders with modern payment gateways](https://github.com/woocommerce/woocommerce/issues/69865)
+- <a href="https://github.com/Automattic/jetpack/pull/55577"><img src="https://img.shields.io/github/pulls/detail/state/Automattic/jetpack/55577?label=Jetpack%20PR%20%2355577" alt="Jetpack pull request 55577 status" align="top"></a> [WP Abilities: Skip a category that is already registered](https://github.com/Automattic/jetpack/pull/55577)
+- <a href="https://github.com/woocommerce/woocommerce/issues/69865"><img src="https://img.shields.io/github/issues/detail/state/woocommerce/woocommerce/69865?label=WooCommerce%20issue%20%2369865" alt="WooCommerce issue 69865 status" align="top"></a> Reproduced duplicate orders on WooCommerce 11.3.1 and traced the cause in [Prevent duplicate orders with modern payment gateways](https://github.com/woocommerce/woocommerce/issues/69865)
 
 ---
 
 ### Projects
 
-**[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)** (PHP, WordPress)
+**[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)** (PHP, WordPress) [![Lint](https://github.com/jeetvaghela12/duplicate-order-guard/actions/workflows/lint.yml/badge.svg)](https://github.com/jeetvaghela12/duplicate-order-guard/actions/workflows/lint.yml)
 
 A WooCommerce plugin that stops the same order from being placed twice by mistake. Each checkout is claimed with one atomic database insert, and the plugin never blocks a sale if something goes wrong. Checked with the WordPress Coding Standards on PHP 7.4 to 8.4.
 
-**[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)** (Python, GitHub Actions) | [live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/)
+**[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)** (Python, GitHub Actions) | [live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/) [![Tests](https://github.com/jeetvaghela12/opensource-contribution-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/jeetvaghela12/opensource-contribution-analyzer/actions/workflows/tests.yml)
 
 A daily dashboard of how fast WooCommerce, Jetpack and Gutenberg reply to pull requests from outside contributors, and which ones nobody has answered yet.
 
-**[ClientShield](https://github.com/jeetvaghela12/clientshield)** (JavaScript) | [try it](https://jeetvaghela12.github.io/clientshield/)
+**[ClientShield](https://github.com/jeetvaghela12/clientshield)** (JavaScript) | [try it](https://jeetvaghela12.github.io/clientshield/) [![Tests](https://github.com/jeetvaghela12/clientshield/actions/workflows/tests.yml/badge.svg)](https://github.com/jeetvaghela12/clientshield/actions/workflows/tests.yml)
 
 Checks a new client's website and email with public DNS and domain records before you start unpaid work. First built in 22 hours at a hackathon.
 
-**[RemitCore by JvX Nexus](https://github.com/jeetvaghela12/JvX_Nexus)** (Python, FastAPI, PostgreSQL), paused
+**[RemitCore by JvX Nexus](https://github.com/jeetvaghela12/JvX_Nexus)** (Python, FastAPI, PostgreSQL), paused [![Tests](https://github.com/jeetvaghela12/JvX_Nexus/actions/workflows/tests.yml/badge.svg)](https://github.com/jeetvaghela12/JvX_Nexus/actions/workflows/tests.yml)
 
 A compliance layer that lets an Indian bank collect international payments for freelancers inside its own app. Signed webhooks, idempotent payment records, field-level encryption, and tests against a real PostgreSQL database.
 
@@ -58,15 +69,3 @@ A compliance layer that lets an Indian bank collect international payments for f
 - I write things down. Almost all of my work so far has been remote and in writing.
 - I use AI coding tools every day, and I review and test what they produce before it ships.
 
----
-
-### Tools
-
-- **WordPress**: PHP, WordPress, WooCommerce, WP-CLI, wp-env, PHPCS (WordPress Coding Standards)
-- **Backend**: Python, FastAPI, SQLAlchemy, PostgreSQL
-- **Frontend**: JavaScript, HTML, CSS
-- **Everyday**: Git, GitHub Actions, Docker, pytest
-
----
-
-[LinkedIn](https://www.linkedin.com/in/jeetvaghela12) | jeetvaghelaj@gmail.com
