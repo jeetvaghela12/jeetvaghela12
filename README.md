@@ -6,8 +6,8 @@ I like the parts of software that break quietly: a webhook that arrives twice, a
 
 Open to remote software engineering roles.
 
-<a href="https://www.linkedin.com/in/jeetvaghela12"><img src="https://img.shields.io/badge/LinkedIn-jeetvaghela12-0A66C2?style=for-the-badge" alt="LinkedIn: jeetvaghela12"></a>
-<a href="mailto:jeetvaghelaj@gmail.com"><img src="https://img.shields.io/badge/Email-jeetvaghelaj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jeetvaghelaj@gmail.com"></a>
+<a href="https://www.linkedin.com/in/jeetvaghela12"><img src="assets/linkedin.svg" height="36" alt="LinkedIn: jeetvaghela12"></a>&nbsp;
+<a href="mailto:jeetvaghelaj@gmail.com"><img src="assets/email.svg" height="36" alt="Email: jeetvaghelaj@gmail.com"></a>
 
 ---
 
