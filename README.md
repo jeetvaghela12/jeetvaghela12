@@ -30,7 +30,7 @@ Also: WooCommerce, WP-CLI, wp-env, PHPCS, PHPUnit, SQLAlchemy, pytest
 
 **[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)** (PHP, WordPress) [![Lint](https://github.com/jeetvaghela12/duplicate-order-guard/actions/workflows/lint.yml/badge.svg)](https://github.com/jeetvaghela12/duplicate-order-guard/actions/workflows/lint.yml)
 
-A WooCommerce plugin that stops the same order from being placed twice by mistake. Each checkout is claimed with one atomic database insert, and the plugin never blocks a sale if something goes wrong. Checked with the WordPress Coding Standards on PHP 7.4 to 8.4.
+A WooCommerce plugin that stops the same order from being placed twice by mistake. Each checkout is claimed with one atomic database insert, and the plugin never blocks a sale if something goes wrong. The WordPress Coding Standards and a PHP 7.4 to 8.4 check run on every push.
 
 **[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)** (Python, GitHub Actions) | [live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/) [![Tests](https://github.com/jeetvaghela12/opensource-contribution-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/jeetvaghela12/opensource-contribution-analyzer/actions/workflows/tests.yml)
 
@@ -48,7 +48,7 @@ A compliance layer that lets an Indian bank collect international payments for f
 
 ### Experience
 
-**AI training and evaluation, DataAnnotation** (remote, contract) | September 2026 to now
+**AI Coding Trainer, DataAnnotation** (remote, contract) | September 2026 to now
 - Created and reviewed 50+ coding tasks used to train and evaluate AI coding agents, built on real public open-source repositories in Python and JavaScript, including React and Svelte web apps.
 - For each task: find a real bug or missing feature in an unfamiliar codebase, write a clear spec and a reference fix, and write tests that pass only for a correct fix while protecting the behaviour that already works.
 - Reviewed other contributors' tasks and repaired weak tests, rubrics and graders.
