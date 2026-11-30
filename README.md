@@ -1,30 +1,10 @@
 # Jeet Vaghela
 
-Solo founder, building from Junagadh, Gujarat.
+Software engineer from Junagadh, Gujarat, India. I write PHP, Python and JavaScript, and these days I spend most of my time inside the WordPress and WooCommerce codebases.
 
-I build backend systems for regulated financial infrastructure — the kind where a duplicate record or an unverified webhook is a real problem, not a warning in a log.
+I like the parts of software that break quietly: a webhook that arrives twice, a checkout submitted three times in one second, a test that passes on my laptop and fails on a clean machine. Most of what I build is about getting those cases right, and writing down how.
 
----
-
-### What I'm building
-
-**[RemitCore](https://github.com/jeetvaghela12/JvX_Nexus)** — cross-border compliance infrastructure for Indian banks.
-
-Indian freelancers and small exporters lose 2–5% on every foreign payment and wait days for a FIRA certificate, so they leave their bank for PayPal or Wise. RemitCore is the data and compliance layer that lets a bank offer the same experience inside its own app.
-
-The bank keeps the money and the customer. We never hold funds — which is also why no payment aggregator licence is required.
-
-Working prototype. Python, FastAPI, PostgreSQL.
-
----
-
-### Projects
-
-**[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)**: a WooCommerce plugin that stops the same order from being placed twice by mistake (double clicks, page refreshes, resent requests). It claims each checkout with one atomic database insert, and it never blocks a sale if something goes wrong.
-
-**[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)**: a daily dashboard of how fast WooCommerce, Jetpack and Gutenberg reply to pull requests from outside contributors. [Live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/)
-
-**[ClientShield](https://github.com/jeetvaghela12/clientshield)**: checks a new client's website and email with public DNS and domain records before you start unpaid work. First built at a hackathon. [Try it](https://jeetvaghela12.github.io/clientshield/)
+Open to remote software engineering roles.
 
 ---
 
@@ -35,21 +15,58 @@ Working prototype. Python, FastAPI, PostgreSQL.
 
 ---
 
-### What I work on
+### Projects
 
-Backend and data modelling for money movement — idempotent recording, HMAC webhook verification against raw bytes, field-level encryption, duplicate detection, decimal-precision money handling.
+**[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)** (PHP, WordPress)
 
-Alongside that, the regulatory side: FEMA, RBI purpose codes, FIRA, and the outsourcing rules that decide what a technology vendor to a bank is allowed to do.
+A WooCommerce plugin that stops the same order from being placed twice by mistake. Each checkout is claimed with one atomic database insert, and the plugin never blocks a sale if something goes wrong. Checked with the WordPress Coding Standards on PHP 7.4 to 8.4.
 
-**Python · FastAPI · SQLAlchemy · PostgreSQL · REST APIs**
+**[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)** (Python, GitHub Actions) | [live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/)
+
+A daily dashboard of how fast WooCommerce, Jetpack and Gutenberg reply to pull requests from outside contributors, and which ones nobody has answered yet.
+
+**[ClientShield](https://github.com/jeetvaghela12/clientshield)** (JavaScript) | [try it](https://jeetvaghela12.github.io/clientshield/)
+
+Checks a new client's website and email with public DNS and domain records before you start unpaid work. First built in 22 hours at a hackathon.
+
+**[RemitCore by JvX Nexus](https://github.com/jeetvaghela12/JvX_Nexus)** (Python, FastAPI, PostgreSQL), paused
+
+A compliance layer that lets an Indian bank collect international payments for freelancers inside its own app. Signed webhooks, idempotent payment records, field-level encryption, and tests against a real PostgreSQL database.
 
 ---
 
-### Elsewhere
+### Experience
 
-- Selected in the top 42 at the GIFT IFIH Young Builders Program startup hackathon
-- Shortlisted for MeitY GENESIS EiR 3.0
+**AI training and evaluation, DataAnnotation** (remote, contract) | September 2026 to now
+- Created and reviewed 50+ coding tasks used to train and evaluate AI coding agents, built on real public open-source repositories in Python and JavaScript, including React and Svelte web apps.
+- For each task: find a real bug or missing feature in an unfamiliar codebase, write a clear spec and a reference fix, and write tests that pass only for a correct fix while protecting the behaviour that already works.
+- Reviewed other contributors' tasks and repaired weak tests, rubrics and graders.
+- Wrote Gujarati prompts with English grading rubrics for language evaluation.
+
+**Founder, JvX Nexus** | June 2026 to September 2026
+- Built RemitCore on my own, from the data model and webhook security to reading the RBI and FEMA rules it had to follow.
+- Selected in the top 42 of the GIFT IFIH Young Builders Program. The idea reached the final screening of MeitY GENESIS EiR 3.0.
+- Paused the company in September 2026. The [README](https://github.com/jeetvaghela12/JvX_Nexus#the-story) explains why and what I learned.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/jeetvaghela12) · [jvxnexus.com](https://jvxnexus.com)
+### How I work
+
+- I reproduce a bug before I change any code, and I keep the reproduction as a test.
+- I write status honestly: what works, what is mocked, and what is not built yet.
+- I think about the person on the other side: the shopper who taps "Place order" twice, the contributor whose pull request nobody has answered.
+- I write things down. Almost all of my work so far has been remote and in writing.
+- I use AI coding tools every day, and I review and test what they produce before it ships.
+
+---
+
+### Tools
+
+- **WordPress**: PHP, WordPress, WooCommerce, WP-CLI, wp-env, PHPCS (WordPress Coding Standards)
+- **Backend**: Python, FastAPI, SQLAlchemy, PostgreSQL
+- **Frontend**: JavaScript, HTML, CSS
+- **Everyday**: Git, GitHub Actions, Docker, pytest
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/jeetvaghela12) | jeetvaghelaj@gmail.com
