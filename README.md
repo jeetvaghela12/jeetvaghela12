@@ -18,11 +18,20 @@ Working prototype. Python, FastAPI, PostgreSQL.
 
 ---
 
-### Previously
+### Projects
 
-**ClientCheck** — client verification for freelancers and IT agencies, so unpaid work doesn't start with an unverified client.
+**[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)**: a WooCommerce plugin that stops the same order from being placed twice by mistake (double clicks, page refreshes, resent requests). It claims each checkout with one atomic database insert, and it never blocks a sale if something goes wrong.
 
-**Open Source Contribution Analyser** — helps open-source mentors evaluate contributors.
+**[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)**: a daily dashboard of how fast WooCommerce, Jetpack and Gutenberg reply to pull requests from outside contributors. [Live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/)
+
+**[ClientShield](https://github.com/jeetvaghela12/clientshield)**: checks a new client's website and email with public DNS and domain records before you start unpaid work. First built at a hackathon. [Try it](https://jeetvaghela12.github.io/clientshield/)
+
+---
+
+### Open source
+
+- **Jetpack**: [WP Abilities: Skip a category that is already registered](https://github.com/Automattic/jetpack/pull/55577) (pull request, open)
+- **WooCommerce**: reproduced duplicate orders on WooCommerce 11.3.1 and traced the cause in [Prevent duplicate orders with modern payment gateways](https://github.com/woocommerce/woocommerce/issues/69865)
 
 ---
 
@@ -38,9 +47,8 @@ Alongside that, the regulatory side: FEMA, RBI purpose codes, FIRA, and the outs
 
 ### Elsewhere
 
-Selected in the top 42 — GIFT IFIH 
-Young Builders Program startup hackathon
-Shortlisted — MeitY GENESIS EiR 3.0
+- Selected in the top 42 at the GIFT IFIH Young Builders Program startup hackathon
+- Shortlisted for MeitY GENESIS EiR 3.0
 
 ---
 
