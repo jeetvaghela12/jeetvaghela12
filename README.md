@@ -4,8 +4,6 @@ Software engineer from Junagadh, Gujarat, India. I write PHP, Python and JavaScr
 
 I like the parts of software that break quietly: a webhook that arrives twice, a checkout submitted three times in one second, a test that passes on my laptop and fails on a clean machine. Most of what I build is about getting those cases right, and writing down how.
 
-Open to remote software engineering roles.
-
 <a href="https://www.linkedin.com/in/jeetvaghela12"><img src="assets/linkedin.svg" height="36" alt="LinkedIn: jeetvaghela12"></a>&nbsp;
 <a href="mailto:jeetvaghelaj@gmail.com"><img src="assets/email.svg" height="36" alt="Email: jeetvaghelaj@gmail.com"></a>
 
