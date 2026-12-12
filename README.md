@@ -21,14 +21,14 @@ Also: WooCommerce, WP-CLI, wp-env, PHPCS, PHPUnit, SQLAlchemy, pytest
 
 - <a href="https://github.com/Automattic/jetpack/pull/55577"><img src="https://img.shields.io/github/pulls/detail/state/Automattic/jetpack/55577?label=Jetpack%20PR%20%2355577" alt="Jetpack pull request 55577 status" align="top"></a> [WP Abilities: Skip a category that is already registered](https://github.com/Automattic/jetpack/pull/55577)
 - <a href="https://github.com/woocommerce/woocommerce/issues/69865"><img src="https://img.shields.io/github/issues/detail/state/woocommerce/woocommerce/69865?label=WooCommerce%20issue%20%2369865" alt="WooCommerce issue 69865 status" align="top"></a> Reproduced duplicate orders on WooCommerce 11.3.1 and traced the cause in [Prevent duplicate orders with modern payment gateways](https://github.com/woocommerce/woocommerce/issues/69865)
-
+- Feedback on the experimental Extensible abilities API in WooCommerce, after adding it to my own plugin: [discussion #70044](https://github.com/woocommerce/woocommerce/discussions/70044)
 ---
 
 ### Projects
 
 **[Duplicate Order Guard](https://github.com/jeetvaghela12/duplicate-order-guard)** (PHP, WordPress) [![Lint](https://github.com/jeetvaghela12/duplicate-order-guard/actions/workflows/lint.yml/badge.svg)](https://github.com/jeetvaghela12/duplicate-order-guard/actions/workflows/lint.yml)
 
-A WooCommerce plugin that stops the same order from being placed twice by mistake. Each checkout is claimed with one atomic database insert, and the plugin never blocks a sale if something goes wrong. The WordPress Coding Standards and a PHP 7.4 to 8.4 check run on every push.
+A WooCommerce plugin that stops the same order from being placed twice by mistake. Each checkout is claimed with one atomic database insert, and the plugin never blocks a sale if something goes wrong. If a duplicate still gets through, for example on the Checkout block, it is put on hold with a note before anyone ships it. AI agents that use the WooCommerce MCP server can see these flagged orders too. The WordPress Coding Standards and a PHP 7.4 to 8.4 check run on every push.
 
 **[Open Source Contribution Analyzer](https://github.com/jeetvaghela12/opensource-contribution-analyzer)** (Python, GitHub Actions) | [live dashboard](https://jeetvaghela12.github.io/opensource-contribution-analyzer/) [![Tests](https://github.com/jeetvaghela12/opensource-contribution-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/jeetvaghela12/opensource-contribution-analyzer/actions/workflows/tests.yml)
 
