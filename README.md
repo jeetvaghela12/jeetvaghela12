@@ -65,5 +65,3 @@ A compliance layer that lets an Indian bank collect international payments for f
 - I write status honestly: what works, what is mocked, and what is not built yet.
 - I think about the person on the other side: the shopper who taps "Place order" twice, the contributor whose pull request nobody has answered.
 - I write things down. Almost all of my work so far has been remote and in writing.
-- I use AI coding tools every day, and I review and test what they produce before it ships.
-
